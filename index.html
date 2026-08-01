@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjay V | Portfolio</title>
+    <meta name="description" content="Sanjay V - Computer Science & Engineering Student, Full Stack Developer, Java Developer, and AI Enthusiast.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons for premium icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Background Particles -->
+    <canvas id="particle-canvas"></canvas>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scroll-bar"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="glass-nav">
+        <div class="nav-container">
+            <a href="#hero" class="logo">Sanjay V<span class="accent-dot">.</span></a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <button id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="ph ph-sun"></i>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content reveal">
+            <h1 class="hero-title">Hi, I'm <span class="gradient-text">Sanjay V</span></h1>
+            <h2 class="hero-subtitle"><span id="typewriter"></span><span class="cursor">|</span></h2>
+            <p class="hero-description">
+                I am a self-motivated and enthusiastic Computer Science and Engineering student passionate about software development, AI, and modern web technologies. I enjoy solving real-world problems through innovative software solutions and continuously improving my technical skills.
+            </p>
+            <div class="hero-buttons">
+                <a href="#" class="btn btn-primary">Download Resume <i class="ph ph-download-simple"></i></a>
+                <a href="#projects" class="btn btn-secondary">View Projects <i class="ph ph-arrow-right"></i></a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-image reveal right">
+            <div class="image-wrapper glass-card glowing-border">
+                <!-- Profile Image -->
+                <img src="profile.jpg" alt="Sanjay V">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section">
+        <div class="section-header reveal">
+            <h2 class="section-title">About Me</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="about-grid">
+            <div class="about-text glass-card reveal left">
+                <ul class="about-list">
+                    <li><i class="ph-fill ph-check-circle accent"></i> Final Year Computer Science Student</li>
+                    <li><i class="ph-fill ph-check-circle accent"></i> Passionate Full Stack Developer</li>
+                    <li><i class="ph-fill ph-check-circle accent"></i> Java Developer</li>
+                    <li><i class="ph-fill ph-check-circle accent"></i> AI Enthusiast</li>
+                    <li><i class="ph-fill ph-check-circle accent"></i> Strong Problem Solver</li>
+                    <li><i class="ph-fill ph-check-circle accent"></i> Team Player</li>
+                </ul>
+            </div>
+            <div class="about-stats reveal right">
+                <div class="stat-card glass-card">
+                    <h3 class="stat-number">4+</h3>
+                    <p class="stat-label">Projects Completed</p>
+                </div>
+                <div class="stat-card glass-card">
+                    <h3 class="stat-number">3+</h3>
+                    <p class="stat-label">Certifications</p>
+                </div>
+                <div class="stat-card glass-card">
+                    <h3 class="stat-number">8.16</h3>
+                    <p class="stat-label">CGPA</p>
+                </div>
+                <div class="stat-card glass-card">
+                    <h3 class="stat-number">5+</h3>
+                    <p class="stat-label">Programming Skills</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section">
+        <div class="section-header reveal">
+            <h2 class="section-title">Education</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="timeline reveal">
+            <div class="timeline-item glass-card">
+                <div class="timeline-dot"></div>
+                <h3 class="timeline-title">Bachelor of Engineering</h3>
+                <h4 class="timeline-subtitle">Computer Science and Engineering</h4>
+                <p class="timeline-duration"><i class="ph ph-calendar-blank"></i> 2023 - 2027</p>
+                <p class="timeline-cgpa">CGPA: <span class="gradient-text">8.16</span></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="section-header reveal">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="skills-grid reveal">
+            <div class="skill-category glass-card">
+                <h3>Programming</h3>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Java</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar" style="--target-width: 90%;"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category glass-card">
+                <h3>Frontend</h3>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>HTML / CSS</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar" style="--target-width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>JavaScript</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar" style="--target-width: 80%;"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category glass-card">
+                <h3>Database & Tools</h3>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>MySQL</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar" style="--target-width: 75%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Git & GitHub</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar" style="--target-width: 85%;"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category glass-card">
+                <h3>Core Concepts</h3>
+                <div class="chip-container">
+                    <span class="chip">Data Structures</span>
+                    <span class="chip">Algorithms</span>
+                    <span class="chip">Object Oriented Programming</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="section-header reveal">
+            <h2 class="section-title">Projects</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="projects-grid reveal">
+            <!-- Project 1 -->
+            <div class="project-card glass-card 3d-card">
+                <div class="project-img-wrapper">
+                    <div class="project-overlay"></div>
+                    <img src="https://images.unsplash.com/photo-1527443154391-507e9dc6c5cc?auto=format&fit=crop&w=600&q=80" alt="Mindsupporter ai">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Mindsupporter ai</h3>
+                    <ul class="project-features">
+                        <li>Hybrid AI + Human Therapist</li>
+                        <li>24/7 CBT Support</li>
+                        <li>ML-based Relapse Prediction</li>
+                    </ul>
+                    <div class="tech-tags">
+                        <span>AI</span><span>ML</span><span>NLP</span><span>Cloud</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn btn-sm btn-primary">Live Demo <i class="ph ph-external-link"></i></a>
+                        <a href="#" class="btn btn-sm btn-outline"><i class="ph ph-github-logo"></i> Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card glass-card 3d-card">
+                <div class="project-img-wrapper">
+                    <div class="project-overlay"></div>
+                    <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=80" alt="Student Management">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Student Management System</h3>
+                    <ul class="project-features">
+                        <li>CRUD Operations</li>
+                        <li>MySQL Database</li>
+                        <li>Responsive Dashboard</li>
+                    </ul>
+                    <div class="tech-tags">
+                        <span>Java</span><span>MySQL</span><span>Frontend</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn btn-sm btn-primary">Live Demo <i class="ph ph-external-link"></i></a>
+                        <a href="#" class="btn btn-sm btn-outline"><i class="ph ph-github-logo"></i> Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card glass-card 3d-card">
+                <div class="project-img-wrapper">
+                    <div class="project-overlay"></div>
+                    <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=600&q=80" alt="Study Tracker">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Study Tracker</h3>
+                    <ul class="project-features">
+                        <li>Student Productivity</li>
+                        <li>Daily Goals</li>
+                        <li>Progress Tracking</li>
+                    </ul>
+                    <div class="tech-tags">
+                        <span>HTML</span><span>CSS</span><span>JS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn btn-sm btn-primary">Live Demo <i class="ph ph-external-link"></i></a>
+                        <a href="#" class="btn btn-sm btn-outline"><i class="ph ph-github-logo"></i> Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card glass-card 3d-card">
+                <div class="project-img-wrapper">
+                    <div class="project-overlay"></div>
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=600&q=80" alt="Event Management">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">College Event Management</h3>
+                    <ul class="project-features">
+                        <li>Event Registration</li>
+                        <li>Notifications</li>
+                        <li>Skill Tracking</li>
+                    </ul>
+                    <div class="tech-tags">
+                        <span>Web Tech</span><span>Database</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn btn-sm btn-primary">Live Demo <i class="ph ph-external-link"></i></a>
+                        <a href="#" class="btn btn-sm btn-outline"><i class="ph ph-github-logo"></i> Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Info Section -->
+    <section class="additional-section">
+        <div class="additional-grid reveal">
+            <!-- Certifications -->
+            <div class="info-card glass-card">
+                <h3 class="info-title"><i class="ph ph-certificate"></i> Certifications</h3>
+                <ul class="info-list">
+                    <li>
+                        <div class="bullet"></div> 
+                        <div>
+                            <span>Full-Stack Web Development with Flask - Infosys Springboard</span>
+                            <br><a href="#" class="btn btn-sm btn-outline" style="padding: 2px 8px; font-size: 0.7rem; margin-top: 5px;">View Credential <i class="ph ph-link"></i></a>
+                        </div>
+                    </li>
+                    <li style="margin-top: 15px;">
+                        <div class="bullet"></div> 
+                        <div>
+                            <span>Java: Data Structures - LinkedIn Learning</span>
+                            <br><a href="https://www.credly.com/badges/bba61481-f185-490f-bd53-ede885da47f9/linked_in?t=td2zdm" target="_blank" class="btn btn-sm btn-outline" style="padding: 2px 8px; font-size: 0.7rem; margin-top: 5px;">View Credential <i class="ph ph-link"></i></a>
+                        </div>
+                    </li>
+                    <li style="margin-top: 15px;">
+                        <div class="bullet"></div> 
+                        <span>Google Cloud</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Achievements -->
+            <div class="info-card glass-card">
+                <h3 class="info-title"><i class="ph ph-trophy"></i> Achievements</h3>
+                <ul class="info-list">
+                    <li><div class="bullet highlight"></div> National Level Kho Kho Winner</li>
+                </ul>
+            </div>
+
+            <!-- Area of Interest -->
+            <div class="info-card glass-card">
+                <h3 class="info-title"><i class="ph ph-lightbulb"></i> Area of Interest</h3>
+                <div class="chip-container">
+                    <span class="chip">Artificial Intelligence</span>
+                    <span class="chip">Full Stack Development</span>
+                    <span class="chip">Software Engineering</span>
+                </div>
+            </div>
+            
+            <!-- Soft Skills -->
+            <div class="info-card glass-card">
+                <h3 class="info-title"><i class="ph ph-users"></i> Soft Skills</h3>
+                <div class="chip-container">
+                    <span class="chip animated">Communication</span>
+                    <span class="chip animated">Leadership</span>
+                    <span class="chip animated">Problem Solving</span>
+                    <span class="chip animated">Teamwork</span>
+                    <span class="chip animated">Time Management</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-header reveal">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="contact-container reveal">
+            <div class="contact-info glass-card">
+                <h3>Let's Connect</h3>
+                <p>Feel free to reach out for collaborations, opportunities, or just a friendly chat!</p>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/sanjay-v-734397331?" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                    <a href="https://github.com/sanjay2308-sa" target="_blank" class="social-icon" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+                    <a href="https://www.credly.com/badges/bba61481-f185-490f-bd53-ede885da47f9/linked_in?t=td2zdm" target="_blank" class="social-icon" aria-label="Credly"><i class="ph ph-medal"></i></a>
+                    <a href="#" class="social-icon" aria-label="Email"><i class="ph ph-envelope-simple"></i></a>
+                    <a href="#" class="social-icon" aria-label="Phone"><i class="ph ph-phone"></i></a>
+                </div>
+            </div>
+            <form class="contact-form glass-card">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder=" " required>
+                    <label for="name">Your Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder=" " required>
+                    <label for="email">Your Email</label>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="4" placeholder=" " required></textarea>
+                    <label for="message">Your Message</label>
+                </div>
+                <button type="submit" class="btn btn-primary w-full">Send Message <i class="ph ph-paper-plane-right"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="glass-footer">
+        <div class="footer-content">
+            <p>Made with ❤️ by <span class="gradient-text">Sanjay V</span></p>
+            <p class="copyright">Copyright © 2026. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to top">
+        <i class="ph ph-caret-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
